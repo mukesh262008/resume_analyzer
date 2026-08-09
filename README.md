@@ -1,4 +1,5 @@
 # ResumeAnalyzer — Candidate Resume Screening & Matching Platform
+Video link - https://youtu.be/tVael9u0uq0?si=ALm0WlI49VYvzbIT
 
 ResumeAnalyzer is a recruiter-focused web platform designed to streamline hiring workflows. It allows recruiters to upload job description documents, automatically extract job requirements, parse multiple TXT resumes, calculate transparent qualification match scores, compare candidates side-by-side, generate assessment reports, and contact candidates directly.
 
